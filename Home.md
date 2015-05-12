@@ -48,7 +48,7 @@ Para instâncias onde uma peça id<sub>j</sub> pode ser alocada *k* vezes na ár
 
 <code>
 10 4 5 60.0
-</code>
+</code><br/>
 <code>
 10 4 5 60.0
 </code>
