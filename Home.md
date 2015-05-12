@@ -28,3 +28,18 @@ make run_default_test_mh;
 Para que o programa possa ser testado por meio de outras instâncias do problema, estas devem ser descritas
 num arquivo de texto e colocadas no sub-diretório *./in* do diretório onde o programa foi compilado. A estrutura do arquivo de instância é descrita pelo quadro a seguir
 
+|            |     L      |    W       |     n     |
+|----------- | ---------- | ---------- |-----------|
+|id<sub>1</sub> | l<sub>1</sub> | w<sub>1</sub> | v<sub>1</sub>|
+|id<sub>2</sub> | l<sub>2</sub> | w<sub>2</sub> | v<sub>2</sub>|
+|&hellip;|&hellip;|&hellip;|&hellip;|
+|id<sub>n</sub> | l<sub>n</sub> | w<sub>n</sub> | v<sub>n</sub>|
+
+onde,
+* L: comprimento da área retangular R;
+* W: largura da área retangular R;
+* n: número de peças a serem alocadas na área R;
+* id<sub>i</sub>: númeiro inteiro que identifica a peça *i* a ser alocada;
+* l<sub>i</sub>: comprimento da peça *i*;
+* w<sub>i</sub>: largura da peça *i*;
+* v<sub>i</sub>: valor da peça *i*;
