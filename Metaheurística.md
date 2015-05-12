@@ -19,7 +19,7 @@ Foi implementada a metaheurística GRASP (*Greedy Randomized Adaptive Search Pro
 
 O parâmetro *GRASPmax* que constrola o laço da linha (4) do algoritmo *GRASP* foi estaticamente definido no código do programa. 
 
-Para a fase  de construção GRASP - linha (5) - foi usado o algoritmo *Contrução*. O parâmetro *k* que determina o tamanho do conjunto $LCR$ da linha (3) foi definido explicitamente no programa.
+Para a fase  de construção GRASP - linha (4.i) - foi usado o algoritmo *Contrução*. O parâmetro *k* que determina o tamanho do conjunto $LCR$ da linha (3) foi definido explicitamente no programa.
 
 **Procedure Construção**<br/>
 **Entradas:** R, L, k
