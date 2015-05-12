@@ -43,3 +43,28 @@ onde,
 * l<sub>i</sub>: comprimento da peça *i*;
 * w<sub>i</sub>: largura da peça *i*;
 * v<sub>i</sub>: valor da peça *i*;
+
+Para instâncias onde uma peça id<sub>j</sub> pode ser alocada *k* vezes na área retangular R, a descrição da peça deve aparecer *k* vezes no arquivo da instância. Como exemplo, na instância que segue juntamente com o código implementado, a peça id = 10 pode ser alocada até 2 vezes na área retangular. Logo, há duas linhas correspondentes à peça no arquivo de descrição da instância, conforme apresentado a seguir.
+
+<code>
+10 4 5 60.0
+</code>
+10 4 5 60.0
+<code>
+</code>
+
+O processamento de novas instâncias pelo do programa é acionado por meio da execução do comando
+com o formato descrito a seguir
+
+<code>
+./non-guillotine-cutting -f <arquivo_instancia> [-ff|-bf|-hm|-mh]
+</code>
+
+onde,
+
+* arquivo_instancia: Nome do arquivo de descrição da instância situado no sub-diretório *./in* do diretório onde o programa foi compilado;
+* [-ff | -bf | -hm | -mh]: Heurística a ser executada.
+  * ff: Heurística Construtiva *First-Fit*
+  * bf: Heurística Construtiva *Best-Fit*
+  * hm: Heurística de Melhoramento
+  * mh: Meta-heurística GRASP
