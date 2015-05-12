@@ -1,8 +1,8 @@
-== Problema do Corte Bidimensional Não Guilhotinado ==
+## Problema do Corte Bidimensional Não Guilhotinado
 Seja uma lista *L* com n retângulos onde cada retângulo *r<sub>i</sub>* tem
 dimensão (*l<sub>i</sub>*; *w<sub>i</sub>*) e um valor *v<sub>i</sub>*, e R uma área retangular dada de tamanho *R = (L; W)*. Deve-se tomar um conjunto de retângulos de *L* e arrumar-los dentro da área retangular de forma a maximizar o valor total dos retângulos colocados em *R*.
 
-== Implementação ==
+## Implementação 
 O programa implementado dispõe de um arquivo *Makefile* para facilitar a compilação do código
 e execução dos testes sobre a instância utilizada. O código pode ser compilado através do comando
 
@@ -14,10 +14,16 @@ Cada comando listado a seguir, executa, respectivamente, a Heurística Construti
 
 <code>
 make run_default_test_ff;
+</code><br/>
+<code>
 make run_default_test_bf;
+</code><br/>
+<code>
 make run_default_test_hm;
+</code><br/>
+<code>
 make run_default_test_mh;
-</code>
+</code><br/>
 
 Para que o programa possa ser testado por meio de outras instâncias do problema, estas devem ser descritas
 num arquivo de texto e colocadas no sub-diretório *./in* do diretório onde o programa foi compilado. A estrutura do arquivo de instância é descrita pelo quadro a seguir
