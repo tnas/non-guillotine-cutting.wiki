@@ -14,7 +14,7 @@ A heurística de melhoramento implementada tem a sua etapa de refinamento basead
 
 **Fim Procedure**
 
-Para a exploração da vizinhança de uma dada solução **s**, é aplicado o movimento de troca de dois de seus itens. Assim, a estrutura utilizada para calcular a vizinhança da solução **s** permuta cada item desta solução com os demais itens. Como exemplo, se a solução é s = (5  1  3  2  4), então  s' = (2  1  3  5  4) é um vizinho de **s**, obtido pela troca dos itens 5 e 2.  O algortimo **Melhoramento** descreve a heurística de melhoramento implementada.
+Para a exploração da vizinhança de uma dada solução **s**, é aplicado o movimento de troca de dois de seus itens. Assim, a estrutura utilizada para calcular a vizinhança da solução **s** permuta cada item desta solução com os demais itens, conforme algoritmo apresentado em [D. G. Coelho](http://www.files.scire.net.br/atrio/cefet-mg-ppgmmc_upl/THESIS/110/dayannegouveiacoelho.pdf). Como exemplo, se a solução é s = (5  1  3  2  4), então  s' = (2  1  3  5  4) é um vizinho de **s**, obtido pela troca dos itens 5 e 2.  O algortimo **Melhoramento** descreve a heurística de melhoramento implementada.
 
 Na linha (2) do algoritmo **Melhoramento**, a lista *L* de retângulos é ordenada em conformidade com uma função g( &middot; ) adotada, a qual atribui a cada *r<sub>i</sub> &isin; L* um valor de eficiência dado por
 **g(r<sub>i</sub>) = (l<sub>i</sub> \* w<sub>i</sub>) / v<sub>i</sub>**
