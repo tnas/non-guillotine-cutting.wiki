@@ -1,7 +1,6 @@
 Em função das características observadas na utilização dos parâmetros *(GRASP\_LOOP, GRASP\_LRC\_PARAM)*
 estes foram fixados em 1000 e 0.50, respectivamente, afim de se comparar os resultados obtidos, a partir da
-meta-heurística implementada, com os resultados apresentados em \cite{AlvarezValdes20071167}. As instâncias
-utilizadas são encontradas em \cite{orlib}. A Tabela abaixo apresenta o comparativo das soluções.
+meta-heurística implementada, com os resultados apresentados em [Alvarez](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.97.7917). As instâncias utilizadas são encontradas em [OR-Library](http://people.brunel.ac.uk/~mastjjb/jeb/orlib/ngcutinfo.html). A Tabela abaixo apresenta o comparativo das soluções.
 
 |**Instância**| **Solução Ótima (Literatura)** | **Solução Encontrada** |
 |-------------|--------------------------------|-------------------------|
