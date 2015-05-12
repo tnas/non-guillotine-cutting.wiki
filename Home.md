@@ -49,8 +49,8 @@ Para instâncias onde uma peça id<sub>j</sub> pode ser alocada *k* vezes na ár
 <code>
 10 4 5 60.0
 </code>
-10 4 5 60.0
 <code>
+10 4 5 60.0
 </code>
 
 O processamento de novas instâncias pelo do programa é acionado por meio da execução do comando
